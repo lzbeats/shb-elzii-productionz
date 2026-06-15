@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- SHB:PAGE_TITLE -->
+    <title>Elzii Productionz</title>
+    <!-- /SHB:PAGE_TITLE -->
+<!-- SHB:FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@700;800&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- /SHB:FONTS -->
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+/* SHB:COLORS */
+:root{
+  --brand:#7C3AED;
+  --brand-deep:#612db9;
+  --gold:#F472B6;
+  --dark:#1A1A0F;
+  --cream:#a96800;
+  --warm-mid:#a16300;
+  --text-muted:rgba(26,26,15,0.45);
+  --text-mid:rgba(26,26,15,0.68);
+}
+/* /SHB:COLORS */
+
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden}
+
+/* SHB:FONT_ROLES */
+.f-head{font-family:'Playfair Display',serif;font-weight:700}
+.f-accent{font-family:'Fraunces',serif;font-style:italic;font-weight:400}
+/* /SHB:FONT_ROLES */
+
+/* NAV */
+nav{position:sticky;top:0;left:0;right:0;z-index:100;background:var(--brand-deep);height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:3px solid var(--gold)}
+.nav-brand{display:flex;align-items:center;gap:12px}
+.nav-logo-circle{width:36px;height:36px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:13px;font-weight:700;color:var(--brand-deep);flex-shrink:0}
+.nav-logo{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:#fff;letter-spacing:0.02em}
+.nav-logo span{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--gold)}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:13px;font-weight:500;color:rgba(255,255,255,0.65);text-decoration:none;letter-spacing:0.04em;transition:color 0.2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--gold);color:var(--brand-deep) !important;padding:10px 22px;border-radius:6px;font-size:13px;font-weight:700;text-decoration:none;letter-spacing:0.04em;transition:all 0.2s}
+.nav-cta:hover{background:#E8B420}
+
+/* HERO */
+.hero{min-height:92vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:80px 48px 80px 80px;gap:64px;position:relative;overflow:hidden;background:var(--cream)}
+.hero::before{content:'';position:absolute;bottom:-100px;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(45,106,79,0.07) 0%,transparent 65%);pointer-events:none}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(45,106,79,0.1);border:1px solid rgba(45,106,79,0.2);border-radius:20px;padding:6px 14px;margin-bottom:24px}
+.hero-eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.hero-eyebrow-text{font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--brand)}
+.hero h1{font-family:'Playfair Display',serif;font-weight:700;font-size:66px;line-height:1.05;color:var(--dark);margin-bottom:24px}
+.hero h1 em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--brand)}
+.hero-sub{font-size:17px;line-height:1.75;color:var(--text-mid);max-width:420px;margin-bottom:40px;font-weight:300}
+.hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.btn-primary{background:var(--brand);color:#fff;padding:16px 32px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;box-shadow:0 8px 24px rgba(45,106,79,0.3);display:inline-block;transition:all 0.2s}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.btn-ghost{font-size:13px;font-weight:600;color:var(--dark);text-decoration:none;letter-spacing:0.04em;display:flex;align-items:center;gap:6px;transition:gap 0.2s}
+.btn-ghost:hover{gap:10px}
+.hero-visual{position:relative}
+.hero-photo{width:100%;height:520px;border-radius:20px;overflow:hidden;box-shadow:0 32px 80px rgba(26,26,15,0.16)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-photo-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,67,50,0.72) 0%,rgba(27,67,50,0.1) 45%,transparent 100%);border-radius:20px}
+.hero-photo-caption{position:absolute;bottom:28px;left:28px;right:28px;color:#fff}
+.hero-photo-name{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;margin-bottom:4px}
+.hero-photo-role{font-size:12px;opacity:0.65;letter-spacing:0.06em;text-transform:uppercase}
+.hero-price-badge{position:absolute;top:24px;right:24px;background:var(--gold);color:var(--brand-deep);border-radius:10px;padding:14px 18px;text-align:center;box-shadow:0 8px 24px rgba(212,160,23,0.4)}
+.hero-price-num{font-family:'Bebas Neue',sans-serif;font-size:32px;line-height:1;letter-spacing:0.04em}
+.hero-price-text{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-top:2px}
+
+/* TRUST BAR */
+.trust-bar{background:var(--brand-deep);padding:18px 48px;display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.5);font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase}
+.trust-dot{width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
+
+/* SECTION LABEL */
+.section-label{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.section-label-line{width:32px;height:2px;background:var(--brand)}
+.section-label-text{font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--brand)}
+
+/* SERVICES */
+.services{padding:120px 48px;background:#fff}
+.services-header{text-align:center;max-width:600px;margin:0 auto 64px}
+.services h2{font-family:'Playfair Display',serif;font-weight:700;font-size:52px;line-height:1.1;margin-bottom:16px}
+.services h2 em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--brand)}
+.services-sub{font-size:17px;line-height:1.7;color:var(--text-mid);font-weight:300}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1040px;margin:0 auto}
+.service-card{border-radius:16px;overflow:hidden;border:1px solid rgba(26,26,15,0.07);background:#fff;transition:transform 0.2s,box-shadow 0.2s}
+.service-card:hover{transform:translateY(-4px);box-shadow:0 20px 48px rgba(26,26,15,0.1)}
+.service-card-img{height:220px;overflow:hidden;position:relative}
+.service-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s}
+.service-card:hover .service-card-img img{transform:scale(1.04)}
+.service-card-num{position:absolute;top:14px;left:16px;font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:0.16em;color:rgba(255,255,255,0.9);background:rgba(27,67,50,0.5);backdrop-filter:blur(4px);padding:4px 10px;border-radius:4px}
+.service-body{padding:24px}
+.service-name{font-family:'Playfair Display',serif;font-weight:700;font-size:22px;color:var(--dark);margin-bottom:8px;line-height:1.2}
+.service-name em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--brand)}
+.service-desc{font-size:13px;line-height:1.7;color:var(--text-muted);margin-bottom:20px}
+.service-footer{display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid rgba(26,26,15,0.07)}
+.service-price{font-family:'Bebas Neue',sans-serif;font-size:30px;color:var(--brand);letter-spacing:0.04em}
+.service-link{font-size:12px;font-weight:700;color:var(--text-muted);letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:color 0.2s}
+.service-link:hover{color:var(--brand)}
+
+/* ABOUT */
+.about{padding:120px 48px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;background:var(--warm-mid)}
+.about-img{width:100%;height:560px;border-radius:20px;overflow:hidden;box-shadow:0 24px 64px rgba(26,26,15,0.14)}
+.about-img img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.about h2{font-family:'Playfair Display',serif;font-weight:700;font-size:46px;line-height:1.1;margin-bottom:20px}
+.about h2 em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--brand)}
+.about-text{font-size:16px;line-height:1.8;color:var(--text-mid);font-weight:300;margin-bottom:16px}
+.about-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:36px;margin-top:8px}
+.about-list li{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--text-mid)}
+.check-circle{width:20px;height:20px;border-radius:50%;background:rgba(45,106,79,0.12);border:1.5px solid rgba(45,106,79,0.3);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:10px;color:var(--brand);font-weight:700}
+
+/* TESTIMONIALS */
+.testimonials{padding:100px 48px;background:var(--brand-deep);position:relative;overflow:hidden}
+.testimonials::before{content:'"';font-family:'Playfair Display',serif;font-size:400px;line-height:0.8;color:rgba(212,160,23,0.06);position:absolute;top:40px;left:20px;pointer-events:none;user-select:none}
+.testimonials-header{text-align:center;margin-bottom:64px;position:relative}
+.testimonials-header h2{font-family:'Playfair Display',serif;font-weight:700;font-size:46px;color:#fff;margin-bottom:12px}
+.testimonials-header h2 em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--gold)}
+.testimonials-header p{font-size:15px;color:rgba(255,255,255,0.4);font-weight:300}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1040px;margin:0 auto;position:relative}
+.tcard{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:32px;transition:background 0.2s}
+.tcard:hover{background:rgba(255,255,255,0.08)}
+.tcard-stars{display:flex;gap:3px;margin-bottom:20px}
+.star{color:var(--gold);font-size:14px}
+.tcard-quote{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:18px;line-height:1.65;color:#fff;margin-bottom:24px}
+.tcard-author{display:flex;align-items:center;gap:12px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.08)}
+.tcard-avatar{width:40px;height:40px;border-radius:50%;overflow:hidden;border:1.5px solid rgba(212,160,23,0.4);flex-shrink:0}
+.tcard-avatar img{width:100%;height:100%;object-fit:cover}
+.tcard-name{font-size:13px;font-weight:600;color:#fff}
+.tcard-meta{font-size:11px;color:rgba(255,255,255,0.38);margin-top:2px}
+
+/* CTA */
+.cta-band{padding:120px 48px;text-align:center;position:relative;overflow:hidden;background:var(--cream)}
+.cta-band::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:700px;height:400px;background:radial-gradient(ellipse,rgba(45,106,79,0.07) 0%,transparent 65%);pointer-events:none}
+.cta-band h2{font-family:'Playfair Display',serif;font-weight:700;font-size:58px;line-height:1.05;color:var(--dark);margin-bottom:20px;white-space:nowrap}
+.cta-band h2 em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--brand)}
+.cta-sub{font-size:17px;line-height:1.7;color:var(--text-mid);max-width:460px;margin:0 auto 40px;font-weight:300}
+.cta-actions{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
+.cta-fine{font-size:12px;color:var(--text-muted);margin-top:18px;letter-spacing:0.04em}
+
+/* FOOTER */
+footer{background:var(--brand-deep);padding:40px 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:3px solid var(--gold)}
+.footer-brand{display:flex;align-items:center;gap:10px}
+.footer-logo-circle{width:30px;height:30px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:11px;font-weight:700;color:var(--brand-deep);flex-shrink:0}
+.footer-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#fff}
+.footer-logo span{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--gold)}
+.footer-text{font-size:12px;color:rgba(255,255,255,0.28);letter-spacing:0.04em}
+.footer-links{display:flex;gap:24px}
+.footer-links a{font-size:12px;color:rgba(255,255,255,0.32);text-decoration:none;letter-spacing:0.04em;transition:color 0.2s}
+.footer-links a:hover{color:rgba(255,255,255,0.7)}
+
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    <!-- SHB:NAV_LOGO_INITIALS -->
+    <div class="nav-logo-circle">EP</div>
+    <!-- /SHB:NAV_LOGO_INITIALS -->
+    <!-- SHB:NAV_LOGO_NAME -->
+    <div class="nav-logo">Elzii <span>Productionz</span></div>
+    <!-- /SHB:NAV_LOGO_NAME -->
+  </div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <!-- SHB:NAV_CTA -->
+    <a href="mailto:hello@elzii.com" class="nav-cta">HOLLA!!!</a>
+    <!-- /SHB:NAV_CTA -->
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <!-- SHB:HERO_EYEBROW -->
+    <div class="hero-eyebrow"><div class="hero-eyebrow-dot"></div><span class="hero-eyebrow-text">nYC, NY</span></div>
+    <!-- /SHB:HERO_EYEBROW -->
+    <!-- SHB:HERO_HEADLINE -->
+    <h1>I am the Chef Supreme!!!</h1>
+    <!-- /SHB:HERO_HEADLINE -->
+    <!-- SHB:HERO_SUB -->
+    <p class="hero-sub">get my goodies</p>
+    <!-- /SHB:HERO_SUB -->
+    <div class="hero-actions">
+      <!-- SHB:HERO_CTA_PRIMARY -->
+    <a href="mailto:hello@elzii.com" class="btn-primary">HOLLA!!!</a>
+    <!-- /SHB:HERO_CTA_PRIMARY -->
+      <!-- SHB:HERO_CTA_GHOST -->
+    <a href="#services" class="btn-ghost">YO &rarr;</a>
+    <!-- /SHB:HERO_CTA_GHOST -->
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-photo">
+      <!-- SHB:HERO_PHOTO -->
+    <img src="https://xcfhezmkrmhqedlgoiir.supabase.co/storage/v1/object/public/intake-uploads/elzii-productionz-856faa/hero.jpg?v=1781494304240" alt="Hero photo" />
+    <!-- /SHB:HERO_PHOTO -->
+      <div class="hero-photo-overlay"></div>
+      <div class="hero-photo-caption">
+        <!-- SHB:HERO_PHOTO_NAME -->
+    <div class="hero-photo-name">El Zii</div>
+    <!-- /SHB:HERO_PHOTO_NAME -->
+        <!-- SHB:HERO_PHOTO_ROLE -->
+    <div class="hero-photo-role">nYC, NY</div>
+    <!-- /SHB:HERO_PHOTO_ROLE -->
+      </div>
+    </div>
+    <!-- SHB:HERO_PRICE_BADGE -->
+    <div class="hero-price-badge"><div class="hero-price-num">500</div><div class="hero-price-text">per day</div></div>
+    <!-- /SHB:HERO_PRICE_BADGE -->
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<!-- SHB:TRUST_BAR -->
+    <div class="trust-bar"><div class="trust-item"><div class="trust-dot"></div>This is it</div><div class="trust-item"><div class="trust-dot"></div>this is not it</div><div class="trust-item"><div class="trust-dot"></div>this is awesome</div><div class="trust-item"><div class="trust-dot"></div>this is an additional one</div></div>
+    <!-- /SHB:TRUST_BAR -->
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header">
+    <div class="section-label" style="justify-content:center">
+      <div class="section-label-line"></div>
+      <span class="section-label-text">Services</span>
+      <div class="section-label-line"></div>
+    </div>
+    <!-- SHB:SERVICES_HEADER -->
+    <h2>Everything you need. <em>Nothing you don't.</em></h2>
+    <p class="services-sub">Pick what fits your life. I handle everything else.</p>
+    <!-- /SHB:SERVICES_HEADER -->
+  </div>
+  <!-- SHB:SERVICES_GRID -->
+    <div class="services-grid">
+    <div class="service-card">
+      <div class="service-card-img" style="background:linear-gradient(135deg,var(--brand),var(--brand-deep))">
+        <div class="service-card-num">01</div>
+      </div>
+      <div class="service-body">
+        <div class="service-name">test 1.</div>
+        <div class="service-footer">
+          <div class="service-price">$1000</div>
+          <a href="mailto:hello@elzii.com" class="service-link">HOLLA!!! &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-card-img" style="background:linear-gradient(135deg,var(--brand),var(--brand-deep))">
+        <div class="service-card-num">02</div>
+      </div>
+      <div class="service-body">
+        <div class="service-name">test 2</div>
+        <div class="service-footer">
+          <div class="service-price">$500</div>
+          <a href="mailto:hello@elzii.com" class="service-link">HOLLA!!! &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- /SHB:SERVICES_GRID -->
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-img">
+    <!-- SHB:ABOUT_PHOTO -->
+    <img src="https://xcfhezmkrmhqedlgoiir.supabase.co/storage/v1/object/public/intake-uploads/elzii-productionz-856faa/about.jpg?v=1781494445375" alt="About photo" />
+    <!-- /SHB:ABOUT_PHOTO -->
+  </div>
+  <div>
+    <div class="section-label">
+      <div class="section-label-line"></div>
+      <span class="section-label-text">About</span>
+    </div>
+    <!-- SHB:ABOUT_HEADLINE -->
+    <h2>Cooking up dope beats by the Pound.</h2>
+    <!-- /SHB:ABOUT_HEADLINE -->
+    <!-- SHB:ABOUT_COPY -->
+    <p class="about-text">This is somme good music.</p>
+    <!-- /SHB:ABOUT_COPY -->
+    <!-- SHB:ABOUT_LIST -->
+    <ul class="about-list"><li><div class="check-circle">&#10003;</div>platinum producer</li><li><div class="check-circle">&#10003;</div>1 million records sold</li><li><div class="check-circle">&#10003;</div>different genres</li><li><div class="check-circle">&#10003;</div>tastemaker</li></ul>
+    <!-- /SHB:ABOUT_LIST -->
+    <!-- SHB:ABOUT_CTA -->
+    <a href="mailto:hello@elzii.com" class="btn-primary">HOLLA!!!</a>
+    <!-- /SHB:ABOUT_CTA -->
+  </div>
+</section>
+
+<!-- A LA CARTE SECTIONS INJECT HERE -->
+<!-- SHB:ALACARTE -->
+<!-- /SHB:ALACARTE -->
+
+<!-- CTA -->
+<section class="cta-band" id="contact">
+  <!-- SHB:CTA_HEADLINE -->
+    <h2>Ready when <em>you are.</em></h2>
+    <!-- /SHB:CTA_HEADLINE -->
+  <!-- SHB:CTA_SUB -->
+    <p class="cta-sub">get my goodies</p>
+    <!-- /SHB:CTA_SUB -->
+  <div class="cta-actions">
+    <!-- SHB:CTA_PRIMARY -->
+    <a href="mailto:hello@elzii.com" class="btn-primary">HOLLA!!!</a>
+    <!-- /SHB:CTA_PRIMARY -->
+    <a href="#services" class="btn-ghost">See All Services &rarr;</a>
+  </div>
+  <!-- SHB:CTA_FINE -->
+    <p class="cta-fine">nYC, NY  &bull;  hello@elzii.com</p>
+    <!-- /SHB:CTA_FINE -->
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <!-- SHB:FOOTER_LOGO_INITIALS -->
+    <div class="footer-logo-circle">EP</div>
+    <!-- /SHB:FOOTER_LOGO_INITIALS -->
+    <!-- SHB:FOOTER_LOGO_NAME -->
+    <div class="footer-logo">Elzii <span>Productionz</span></div>
+    <!-- /SHB:FOOTER_LOGO_NAME -->
+  </div>
+  <!-- SHB:FOOTER_COPYRIGHT -->
+    <div class="footer-text">&copy; 2026 Elzii Productionz. All rights reserved. &nbsp;&bull;&nbsp; <a href="https://getmybrandbuilt.com" style="color:rgba(255,255,255,0.28);text-decoration:none">Designed by GetMyBrandBuilt.com</a></div>
+    <!-- /SHB:FOOTER_COPYRIGHT -->
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Book</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
